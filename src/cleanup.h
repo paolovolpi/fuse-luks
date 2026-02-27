@@ -1,0 +1,4 @@
+#ifndef FUSELUKS_CLEANUP_H
+#define FUSELUKS_CLEANUP_H
+
+#endif
